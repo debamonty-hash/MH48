@@ -1,0 +1,6 @@
+{
+  "name": "CAKE MH-48 Celebration Studio",
+  "description": "Freshly baked birthday, wedding, photo and custom cakes from CAKE MH-48, Navi Mumbai. Order on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
